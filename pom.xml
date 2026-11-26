@@ -21,7 +21,7 @@
         <baseUrl>https://opensource-demo.orangehrmlive.com</baseUrl>
         <username>Admin</username>
         <password>admin123</password>
-        <headless>false</headless>
+        <headless>true</headless>
         <explicitWaitSeconds>20</explicitWaitSeconds>
         <keepBrowserOpenOnFailure>false</keepBrowserOpenOnFailure>
     </properties>
