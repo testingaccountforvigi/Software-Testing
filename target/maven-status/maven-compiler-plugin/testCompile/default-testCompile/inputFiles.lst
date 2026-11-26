@@ -1,0 +1,10 @@
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/base/BaseTest.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/pages/AddCandidatePage.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/pages/CandidateListPage.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/pages/CandidateProfilePage.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/pages/LoginPage.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/pages/NavigationBar.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/tests/AddCandidateTest.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/utils/ConfigReader.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/utils/DriverFactory.java
+/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/src/test/java/utils/ExtentManager.java

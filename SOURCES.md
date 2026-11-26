@@ -1,0 +1,11 @@
+# Reference sources used for this project
+
+1. **Assignment brief supplied by the student:** `miniproject.pdf`, pages 1-7. Project 10 names `AddCandidatePage`, `CandidateProfilePage`, `CandidateListPage`, and `AddCandidateTest`. The common guidelines require the provided framework, exactly three business Page Objects, TestNG, DataProvider, Extent Reports, explicit waits, assertions, and POM.
+2. **OrangeHRM official demo repository:** <https://github.com/orangehrm/orangehrm> - identifies `https://opensource-demo.orangehrmlive.com` as the live demo.
+3. **OrangeHRM Help Center - How To Add Candidates To Created Vacancies:** <https://help.orangehrm.com/hc/en-us/articles/10457315002777-How-To-Add-Candidates-To-Created-Vacancies> - documents Recruitment > Candidates, the Add Candidate form labels, required fields, resume extensions and 5 MB maximum, and candidate list filters. The version inspected for this project shows an update date of March 19, 2026.
+4. **OrangeHRM Help Center - How to View and Manage a Candidate Profile:** <https://help.orangehrm.com/hc/en-us/articles/10876907600153-How-to-View-and-Manage-a-Candidate-Profile> - documents opening a candidate from the list, the preview-to-new-tab action, and the Details, Resume, Notes, Attachments, and Email History sections. The version inspected for this project shows an update date of March 19, 2026.
+5. **Selenium official downloads:** <https://www.selenium.dev/downloads/> - Selenium Java Maven dependency version used: 4.54.0 (latest stable shown on November 26, 2026).
+6. **Maven Central - TestNG:** <https://central.sonatype.com/artifact/org.testng/testng> - TestNG 7.12.0.
+7. **Maven Central - ExtentReports:** <https://central.sonatype.com/artifact/com.aventstack/extentreports> - ExtentReports 5.1.2.
+
+The public demo's login route renders a JavaScript application. This environment could retrieve the public page response and official Help Center content but could not execute an interactive Chrome session, log into the account, or inspect live DOM elements. The locators are therefore documented UI-based and designed to tolerate common OrangeHRM markup patterns; they still need their first actual execution against the demo from the student's Chrome installation.

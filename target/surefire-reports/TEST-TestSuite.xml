@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="503.665" tests="10" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="27"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="keepBrowserOpenOnFailure" value="false"/>
+    <property name="java.class.path" value="/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/test-classes:/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/classes:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-java/4.54.0/selenium-java-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-api/4.54.0/selenium-api-4.54.0.jar:/Users/vigilant/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.54.0/selenium-chrome-driver-4.54.0.jar:/Users/vigilant/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.54.0/selenium-chromium-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-json/4.54.0/selenium-json-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.54.0/selenium-manager-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-latest/4.54.0/selenium-devtools-latest-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v156/4.54.0/selenium-devtools-v156-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v157/4.54.0/selenium-devtools-v157-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v158/4.54.0/selenium-devtools-v158-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.54.0/selenium-edge-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.54.0/selenium-firefox-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.54.0/selenium-ie-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.54.0/selenium-remote-driver-4.54.0.jar:/Users/vigilant/.m2/repository/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar:/Users/vigilant/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/vigilant/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/vigilant/.m2/repository/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar:/Users/vigilant/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-api/1.68.0/opentelemetry-api-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-context/1.68.0/opentelemetry-context-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-common/1.68.0/opentelemetry-common-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.68.0/opentelemetry-exporter-logging-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.68.0/opentelemetry-sdk-common-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.68.0/opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.68.0/opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.68.0/opentelemetry-sdk-trace-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.68.0/opentelemetry-sdk-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.68.0/opentelemetry-sdk-metrics-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.68.0/opentelemetry-sdk-logs-1.68.0.jar:/Users/vigilant/.m2/repository/net/bytebuddy/byte-buddy/1.18.17/byte-buddy-1.18.17.jar:/Users/vigilant/.m2/repository/org/jetbrains/annotations/26.1.0/annotations-26.1.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-http/4.54.0/selenium-http-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-os/4.54.0/selenium-os-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.54.0/selenium-safari-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-support/4.54.0/selenium-support-4.54.0.jar:/Users/vigilant/.m2/repository/org/testng/testng/7.12.0/testng-7.12.0.jar:/Users/vigilant/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/vigilant/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/vigilant/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/vigilant/.m2/repository/com/aventstack/extentreports/5.1.2/extentreports-5.1.2.jar:/Users/vigilant/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/vigilant/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/vigilant/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/vigilant/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/vigilant/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/vigilant/.m2/repository/org/slf4j/slf4j-simple/2.0.17/slf4j-simple-2.0.17.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="password" value="admin123"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="27"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/27.0.1.0.3/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/surefire/surefirebooter-20261126141024041_3.jar /Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/surefire 2026-11-26T14-10-23_973-jvmRun1 surefire-20261126141024041_1tmp surefire_0-20261126141024041_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/test-classes:/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/classes:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-java/4.54.0/selenium-java-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-api/4.54.0/selenium-api-4.54.0.jar:/Users/vigilant/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.54.0/selenium-chrome-driver-4.54.0.jar:/Users/vigilant/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.54.0/selenium-chromium-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-json/4.54.0/selenium-json-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.54.0/selenium-manager-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-latest/4.54.0/selenium-devtools-latest-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v156/4.54.0/selenium-devtools-v156-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v157/4.54.0/selenium-devtools-v157-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v158/4.54.0/selenium-devtools-v158-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.54.0/selenium-edge-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.54.0/selenium-firefox-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.54.0/selenium-ie-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.54.0/selenium-remote-driver-4.54.0.jar:/Users/vigilant/.m2/repository/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar:/Users/vigilant/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/vigilant/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/vigilant/.m2/repository/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar:/Users/vigilant/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-api/1.68.0/opentelemetry-api-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-context/1.68.0/opentelemetry-context-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-common/1.68.0/opentelemetry-common-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.68.0/opentelemetry-exporter-logging-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.68.0/opentelemetry-sdk-common-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.68.0/opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.68.0/opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.68.0/opentelemetry-sdk-trace-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.68.0/opentelemetry-sdk-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.68.0/opentelemetry-sdk-metrics-1.68.0.jar:/Users/vigilant/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.68.0/opentelemetry-sdk-logs-1.68.0.jar:/Users/vigilant/.m2/repository/net/bytebuddy/byte-buddy/1.18.17/byte-buddy-1.18.17.jar:/Users/vigilant/.m2/repository/org/jetbrains/annotations/26.1.0/annotations-26.1.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-http/4.54.0/selenium-http-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-os/4.54.0/selenium-os-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.54.0/selenium-safari-driver-4.54.0.jar:/Users/vigilant/.m2/repository/org/seleniumhq/selenium/selenium-support/4.54.0/selenium-support-4.54.0.jar:/Users/vigilant/.m2/repository/org/testng/testng/7.12.0/testng-7.12.0.jar:/Users/vigilant/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/vigilant/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/vigilant/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/vigilant/.m2/repository/com/aventstack/extentreports/5.1.2/extentreports-5.1.2.jar:/Users/vigilant/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/vigilant/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/vigilant/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/vigilant/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/vigilant/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/vigilant/.m2/repository/org/slf4j/slf4j-simple/2.0.17/slf4j-simple-2.0.17.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/vigilant"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-10-24"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/27.0.1.0.3/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="explicitWaitSeconds" value="20"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2/target/surefire/surefirebooter-20261126141024041_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="27.0.1.0.3"/>
+    <property name="user.name" value="vigilant"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.5"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/vigilant/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/0d/yv53j3ls4p31xshdbwpyppgc0000gn/T/"/>
+    <property name="java.version" value="27.0.1.0.3"/>
+    <property name="user.dir" value="/Users/vigilant/Desktop/OrangeHRM-Candidate-Registration 2"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="headless" value="false"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="baseUrl" value="https://opensource-demo.orangehrmlive.com"/>
+    <property name="java.library.path" value="/Users/vigilant/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="27.0.1.0.3"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="71.0"/>
+    <property name="username" value="Admin"/>
+  </properties>
+  <testcase name="addCandidateWithValidData[Asha, QA, Patel, 9823456710](1)" classname="tests.AddCandidateTest" time="9.101">
+    <system-out><![CDATA[
+========== START TEST: addCandidateWithValidData ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+
+[TEST] Starting candidate form filling...
+[OrangeHRM] Entered First Name: QA57B3C7Asha
+[OrangeHRM] Entered Middle Name: QA
+[OrangeHRM] Entered Last Name: Patel
+[OrangeHRM] No selectable option available for Vacancy
+[OrangeHRM] Entered Email: qa.candidate.57b3c7@example.com
+[OrangeHRM] Entered Contact Number: 9823456710
+[OrangeHRM] Resume uploaded: sample_resume.txt
+[OrangeHRM] Entered Keywords: Automation, Selenium, Java
+[OrangeHRM] Application date entered: 2026-26-11
+[OrangeHRM] Notes entered.
+[OrangeHRM] Consent handled.
+[TEST] Candidate form filling completed.
+[OrangeHRM] Save button clicked.
+[OrangeHRM] Navigating to Candidates list: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Candidate filter panel is visible.
+[OrangeHRM] Candidate search executed: QA57B3C7Asha
+]]></system-out>
+    <system-err><![CDATA[[main] INFO org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+]]></system-err>
+  </testcase>
+  <testcase name="addCandidateWithValidData[Rohan, Dev, Mehta, 9812345670](2)" classname="tests.AddCandidateTest" time="10.103">
+    <system-out><![CDATA[
+========== START TEST: addCandidateWithValidData ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+
+[TEST] Starting candidate form filling...
+[OrangeHRM] Entered First Name: QAC74E72Rohan
+[OrangeHRM] Entered Middle Name: Dev
+[OrangeHRM] Entered Last Name: Mehta
+[OrangeHRM] No selectable option available for Vacancy
+[OrangeHRM] Entered Email: qa.candidate.c74e72@example.com
+[OrangeHRM] Entered Contact Number: 9812345670
+[OrangeHRM] Resume uploaded: sample_resume.txt
+[OrangeHRM] Entered Keywords: Automation, Selenium, Java
+[OrangeHRM] Application date entered: 2026-26-11
+[OrangeHRM] Notes entered.
+[OrangeHRM] Consent handled.
+[TEST] Candidate form filling completed.
+[OrangeHRM] Save button clicked.
+[OrangeHRM] Navigating to Candidates list: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Candidate filter panel is visible.
+[OrangeHRM] Candidate search executed: QAC74E72Rohan
+]]></system-out>
+  </testcase>
+  <testcase name="addCandidateWithValidData[Mira, Automation, Shah, 9898765432](3)" classname="tests.AddCandidateTest" time="14.513">
+    <system-out><![CDATA[
+========== START TEST: addCandidateWithValidData ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+
+[TEST] Starting candidate form filling...
+[OrangeHRM] Entered First Name: QA03768FMira
+[OrangeHRM] Entered Middle Name: Automation
+[OrangeHRM] Entered Last Name: Shah
+[OrangeHRM] No selectable option available for Vacancy
+[OrangeHRM] Entered Email: qa.candidate.03768f@example.com
+[OrangeHRM] Entered Contact Number: 9898765432
+[OrangeHRM] Resume uploaded: sample_resume.txt
+[OrangeHRM] Entered Keywords: Automation, Selenium, Java
+[OrangeHRM] Application date entered: 2026-26-11
+[OrangeHRM] Notes entered.
+[OrangeHRM] Consent handled.
+[TEST] Candidate form filling completed.
+[OrangeHRM] Save button clicked.
+[OrangeHRM] Navigating to Candidates list: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Candidate filter panel is visible.
+[OrangeHRM] Candidate search executed: QA03768FMira
+]]></system-out>
+  </testcase>
+  <testcase name="addCandidateWithValidData[Aarav, , Iyer, 9876501234](4)" classname="tests.AddCandidateTest" time="9.841">
+    <system-out><![CDATA[
+========== START TEST: addCandidateWithValidData ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+
+[TEST] Starting candidate form filling...
+[OrangeHRM] Entered First Name: QAB6906BAarav
+[OrangeHRM] Entered Middle Name: 
+[OrangeHRM] Entered Last Name: Iyer
+[OrangeHRM] No selectable option available for Vacancy
+[OrangeHRM] Entered Email: qa.candidate.b6906b@example.com
+[OrangeHRM] Entered Contact Number: 9876501234
+[OrangeHRM] Resume uploaded: sample_resume.txt
+[OrangeHRM] Entered Keywords: Automation, Selenium, Java
+[OrangeHRM] Application date entered: 2026-26-11
+[OrangeHRM] Notes entered.
+[OrangeHRM] Consent handled.
+[TEST] Candidate form filling completed.
+[OrangeHRM] Save button clicked.
+[OrangeHRM] Navigating to Candidates list: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Candidate filter panel is visible.
+[OrangeHRM] Candidate search executed: QAB6906BAarav
+]]></system-out>
+  </testcase>
+  <testcase name="searchCandidateAndVerifyProfile" classname="tests.AddCandidateTest" time="34.943">
+    <failure message="Profile should display the submitted email. expected [true] but found [false]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Profile should display the submitted email. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.AddCandidateTest.searchCandidateAndVerifyProfile(AddCandidateTest.java:361)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========== START TEST: searchCandidateAndVerifyProfile ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+
+[TEST] Starting candidate form filling...
+[OrangeHRM] Entered First Name: Profile8B47A2
+[OrangeHRM] Entered Middle Name: Automation
+[OrangeHRM] Entered Last Name: Verification
+[OrangeHRM] Selected Vacancy: Junior Account Assistant
+[OrangeHRM] Entered Email: profile.8b47a2@example.com
+[OrangeHRM] Entered Contact Number: 9876543210
+[OrangeHRM] Resume uploaded: sample_resume.txt
+[OrangeHRM] Entered Keywords: Profile, Selenium, Regression
+[OrangeHRM] Application date entered: 2026-26-11
+[OrangeHRM] Notes entered.
+[OrangeHRM] Consent handled.
+[TEST] Candidate form filling completed.
+[OrangeHRM] Save button clicked.
+[OrangeHRM] Navigating to Candidates list: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Candidate filter panel is visible.
+[OrangeHRM] Candidate search executed: Profile8B47A2
+[OrangeHRM] Could not find profile value: profile.8b47a2@example.com
+[OrangeHRM] Actual profile content:
+Admin
+PIM
+Leave
+Time
+Recruitment
+My Info
+Performance
+Dashboard
+Directory
+Maintenance
+Claim
+Buzz
+Recruitment
+Upgrade
+John Doe
+Candidates
+Vacancies
+Candidates
+Job Title
+-- Select --
+Vacancy
+-- Select --
+Hiring Manager
+-- Select --
+Status
+-- Select --
+Candidate Name
+Invalid
+Keywords
+Date of Application
+ Method of Application
+-- Select --
+Reset
+Search
+
+Add
+(77) Records Found
+Vacancy
+Candidate
+Hiring Manager
+Date of Application
+Status
+Actions
+QA Vacancy 1795682395922049
+Chris884 Doe
+John952 Taylor
+2026-26-11
+Application Initiated
+Junior Account Assistant
+QAE07C7CAarav Iyer
+(Deleted)
+2026-26-11
+Application Initiated
+QAB6906BAarav Iyer
+(Deleted)
+2026-26-11
+Junior Account Assistant
+QAF94168Rohan Dev Mehta
+(Deleted)
+2026-26-11
+Application Initiated
+QA8D3E9DRohan Dev Mehta
+(Deleted)
+2026-26-11
+QAC74E72Rohan Dev Mehta
+(Deleted)
+2026-26-11
+Junior Account Assistant
+QAE07766Asha QA Patel
+(Deleted)
+2026-26-11
+Application Initiated
+QA3A67FAAsha QA Patel
+(Deleted)
+2026-26-11
+QA57B3C7Asha QA Patel
+(Deleted)
+2026-26-11
+QAE4BE3FMira Automation Shah
+(Deleted)
+2026-26-11
+QABD01AEMira Automation Shah
+(Deleted)
+2026-26-11
+QA03768FMira Automation Shah
+(Deleted)
+2026-26-11
+Payroll Administrator
+testing automation task
+John Mike Doe
+2026-26-11
+Application Initiated
+Alex Taylor
+(Deleted)
+2026-26-11
+Profile32EBC9 Automation Verification
+(Deleted)
+2026-26-11
+Junior Account Assistant
+Profile8B47A2 Automation Verification
+(Deleted)
+2026-26-11
+Application Initiated
+QA Vacancy 1795682515101337
+Jane818 Wilson
+Alex387 Wilson
+2026-26-11
+Interview Scheduled
+Tanmay Anderson O'Keefe
+(Deleted)
+2024-29-03
+Tanmay sree Dachu
+(Deleted)
+2024-06-02
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Interview Scheduled
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Rejected
+Senior QA Lead
+John Doe
+(Deleted)
+2024-06-02
+Shortlisted
+Manu K M
+(Deleted)
+2024-06-02
+Manu K M
+(Deleted)
+2024-06-02
+Manu K M
+(Deleted)
+2024-06-02
+madhav m
+(Deleted)
+2024-06-02
+madhav m
+(Deleted)
+2024-06-02
+madhav m
+(Deleted)
+2024-06-02
+madhav m
+(Deleted)
+2024-06-02
+madhav m
+(Deleted)
+2024-06-02
+madhav m
+(Deleted)
+2024-06-02
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Rejected
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Application Initiated
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Application Initiated
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Rejected
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Gautham Raj R
+(Deleted)
+2024-06-02
+Shortlisted
+Senior QA Lead
+Cedric C Ross.
+(Deleted)
+2024-06-02
+Shortlisted
+1
+2
+OrangeHRM OS 5.9
+© 2005 - 2026 OrangeHRM, Inc. All rights reserved.
+Profile8B47A2
+on
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+]]></system-out>
+  </testcase>
+  <testcase name="validateMalformedEmailAddress" classname="tests.AddCandidateTest" time="3.871">
+    <system-out><![CDATA[
+========== START TEST: validateMalformedEmailAddress ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+[OrangeHRM] Entered First Name: Email870487
+[OrangeHRM] Entered Last Name: Validation
+[OrangeHRM] Entered Email: not-an-email-address
+[OrangeHRM] Save button clicked.
+]]></system-out>
+    <system-err><![CDATA[[OrangeHRM] TEST FAILED: java.lang.AssertionError: Profile should display the submitted email. expected [true] but found [false]
+]]></system-err>
+  </testcase>
+  <testcase name="validateRequiredCandidateFields[First Name](1)" classname="tests.AddCandidateTest" time="11.626">
+    <system-out><![CDATA[
+========== START TEST: validateRequiredCandidateFields ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+[OrangeHRM] Entered First Name: 
+[OrangeHRM] Entered Last Name: Check
+[OrangeHRM] Entered Email: required.8a9d69@example.com
+[OrangeHRM] Save button clicked.
+]]></system-out>
+  </testcase>
+  <testcase name="validateRequiredCandidateFields[Last Name](2)" classname="tests.AddCandidateTest" time="28.302">
+    <system-out><![CDATA[
+========== START TEST: validateRequiredCandidateFields ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+[OrangeHRM] Entered First Name: Required31A130
+[OrangeHRM] Entered Last Name: 
+[OrangeHRM] Entered Email: required.31a130@example.com
+[OrangeHRM] Save button clicked.
+]]></system-out>
+  </testcase>
+  <testcase name="validateRequiredCandidateFields[Email](3)" classname="tests.AddCandidateTest" time="19.008">
+    <system-out><![CDATA[
+========== START TEST: validateRequiredCandidateFields ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Add Candidate form is ready.
+[OrangeHRM] Add Candidate form opened.
+[OrangeHRM] Entered First Name: Required71227F
+[OrangeHRM] Entered Last Name: Check
+[OrangeHRM] Entered Email: 
+[OrangeHRM] Save button clicked.
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCandidateListFilterControls" classname="tests.AddCandidateTest" time="10.69">
+    <system-out><![CDATA[
+========== START TEST: verifyCandidateListFilterControls ==========
+[OrangeHRM] Login successful. Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+[OrangeHRM] Step 1/3: Opening Recruitment...
+[OrangeHRM] Recruitment module URL: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+[OrangeHRM] Step 2/3: Opening Candidates...
+[OrangeHRM] Step 3/3: Candidates page verified.
+[OrangeHRM] Candidate filter panel is visible.
+[TEST] Filter field verified: Job Title
+[TEST] Filter field verified: Vacancy
+[TEST] Filter field verified: Hiring Manager
+[TEST] Filter field verified: Status
+[TEST] Filter field verified: Candidate Name
+[TEST] Filter field verified: Keywords
+[TEST] Filter field verified: Date of Application
+[TEST] Filter field verified: Method of Application
+[OrangeHRM] Filter tested: Candidate Name
+[OrangeHRM] Filter tested: Keywords
+[OrangeHRM] Application date range fields tested.
+[OrangeHRM] Candidate filters reset.
+]]></system-out>
+  </testcase>
+</testsuite>

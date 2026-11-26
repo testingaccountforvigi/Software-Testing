@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Candidate Registration Suite" verbose="1" parallel="false">
+    <test name="Project 10 - Candidate Registration">
+        <classes>
+            <class name="tests.AddCandidateTest"/>
+        </classes>
+    </test>
+</suite>

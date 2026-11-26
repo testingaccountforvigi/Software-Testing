@@ -1,0 +1,9 @@
+AUTOMATION TEST CANDIDATE - SAMPLE RESUME
+
+Name: Selenium Automation Candidate
+Role: QA Automation Engineer
+Skills: Java, Selenium WebDriver, TestNG, Maven, Page Object Model, Regression Testing
+Experience: Sample test data created only for OrangeHRM candidate-registration automation.
+Email: qa.sample@example.com
+
+This is a plain-text sample resume. OrangeHRM's published candidate registration guide lists .txt as an accepted resume format.

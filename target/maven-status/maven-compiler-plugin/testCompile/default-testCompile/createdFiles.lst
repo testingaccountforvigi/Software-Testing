@@ -1,0 +1,10 @@
+utils/ExtentManager.class
+pages/AddCandidatePage.class
+pages/NavigationBar.class
+pages/CandidateProfilePage.class
+utils/ConfigReader.class
+tests/AddCandidateTest.class
+pages/CandidateListPage.class
+pages/LoginPage.class
+base/BaseTest.class
+utils/DriverFactory.class
